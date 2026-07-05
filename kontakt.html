@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Luhdorf erLeben e.V.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-row">
+    <a class="brand" href="index.html"><img class="mark" src="https://www.luhdorf.de/wp-content/uploads/2026/05/cropped-luhdorf-logo.svg_-270x270.png" alt="Logo Luhdorf erLeben e.V."><span>Luhdorf erLeben</span></a>
+    <label class="menu-toggle" for="nav-check">Menü ☰</label>
+    <input type="checkbox" id="nav-check">
+    <nav class="links">
+      <a href="index.html">Start</a><a href="ueber-luhdorf.html">Über Luhdorf</a><a href="ortsvorsteher.html">Ortsvorsteher</a><a href="aktuelles.html">Aktuelles</a><a href="vom-dorf-fuers-dorf.html">Vom Dorf – Für’s Dorf</a><a href="unterstuetzer.html">Mein Haus, Hof &amp; Garten</a><a href="verein.html">Luhdorf erLeben e.V.</a><a href="mitglied-werden.html">Mitglied werden</a><a href="veranstaltungen.html">Veranstaltungen</a><a href="kontakt.html" class="active">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap grid cols-2">
+    <div>
+      <span class="eyebrow">Schreib uns</span>
+      <h1>Kontakt</h1>
+      <p class="lead">Ob Mitgliedsantrag, Frage zum Dorffest oder Idee fürs Vereinsleben – wir freuen uns
+      von dir zu hören.</p>
+      <div class="card">
+        <h3>Luhdorf erLeben e.V.</h3>
+        <p style="margin:0;">Drögenkamp 7A<br>21423 Winsen (Luhe)<br>
+        <a href="mailto:erleben@luhdorf.de">erleben@luhdorf.de</a></p>
+      </div>
+      <div class="notice">
+        <strong>Für die Redaktion:</strong> Die bisherige Kontaktseite und die Vereinsseite nannten
+        unterschiedliche Vorstandsbesetzungen. Bitte hier die tatsächlich aktuellen Namen eintragen,
+        sobald sie offiziell bestätigt sind. Außerdem: Ein echtes Kontaktformular braucht auf einer
+        statischen Website einen Formular-Dienst (z.&nbsp;B. Formspree) oder ein eigenes Hosting-Backend –
+        bis dahin verweist diese Seite bewusst auf die E-Mail-Adresse.
+      </div>
+    </div>
+    <div class="card" style="align-self:start;">
+      <h3>Weitere Ansprechpartner</h3>
+      <ul class="plain">
+        <li><strong>Ortsvorsteher Rolf Gevers</strong><br>
+        <a href="mailto:rolf.gevers@luhdorf.de">rolf.gevers@luhdorf.de</a><br>
+        Sprechzeit: freitags 16–18 Uhr</li>
+        <li style="margin-top:.6em;"><strong>Theatergruppe – Andrea Steinich</strong><br>
+        04171 4633 · <a href="mailto:andrea.steinich@gmail.com">andrea.steinich@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-col">
+      <h4>Luhdorf erLeben e.V.</h4>
+      <ul>
+        <li>Drögenkamp 7A</li>
+        <li>21423 Winsen (Luhe)</li>
+        <li><a href="mailto:erleben@luhdorf.de">erleben@luhdorf.de</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Verein</h4>
+      <ul>
+        <li><a href="verein.html">Über den Verein</a></li>
+        <li><a href="mitglied-werden.html">Mitglied werden</a></li>
+        <li><a href="https://www.luhdorf.de/wp-content/uploads/2023/07/Satzung-Luhdorf-erLeben-e.V.pdf">Satzung (PDF)</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Dorf</h4>
+      <ul>
+        <li><a href="ueber-luhdorf.html">Über Luhdorf</a></li>
+        <li><a href="ortsvorsteher.html">Ortsvorsteher</a></li>
+        <li><a href="veranstaltungen.html">Veranstaltungen</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Luhdorf erLeben e.V.</span>
+    <span>Luhdorf · Winsen (Luhe) · Landkreis Harburg</span>
+  </div>
+</footer>
+<script>
+document.addEventListener('click', function(e){
+  if(e.target.closest('nav.links a')){
+    var c = document.getElementById('nav-check');
+    if(c) c.checked = false;
+  }
+});
+</script>
+</body>
+</html>
